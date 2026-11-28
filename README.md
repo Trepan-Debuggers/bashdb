@@ -2,9 +2,9 @@
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/bashdb.svg)](https://repology.org/project/bashdb/versions)
 
-Here, we have a debugger for Bash 5.2 and higher.
+This repository provides a debugger for Bash 5.3 and higher.
 
-Other branches in this repository support earlier versions of Bash. For example, use branch 4.1 for Bash version 4.1.
+Other branches in this repository support earlier Bash versions. For example, use branch 4.1 for Bash version 4.1.
 
 The command syntax generally follows that of the [zsh debugger ](https://github.com/rocky/zshdb), trepanning debuggers, and, more generally, GNU debugger *gdb*.
 
@@ -21,7 +21,7 @@ If bash isn't installed in a way that will find bashdb, then:
 ```
 
 The downside here is that $0 will be "bashdb" not
-bash-script-name. Also acall stack will show the invocation to bashdb.
+bash-script-name. Also, a call stack will show the invocation to bashdb.
 
 Finally, to invoke the debugger from the script
 
@@ -51,16 +51,14 @@ You can get around this by invoking a command script that sets up the debugger i
   $
 ```
 
-Above it came out to */dev/pts/3*. Let's go with that. Put the following
-in a file say */tmp/bashdb-configure*
+Above, it came out to */dev/pts/3*. Let's go with that. Put the following in a file, say */tmp/bashdb-configure*
 
 ```
   source /dev/pts/3
   tty /dev/pts/3
 ```
 
-Now arrange to read that configuration file using the *-x* or *--eval-command*
-switch:
+Now arrange to read that configuration file using the *-x* or *--eval-command* switch:
 
 ```
   source <bashdb-installation>/bashdb-trace -L <bashdb-installation> -x /tmp/bashdb-configure
