@@ -21,16 +21,10 @@ Sources are in git.
    $ cd bashdb
 ```
 
-## Build configure
+## Build configure script and run configure
 
 ```
    $ bash ./autogen.sh
-```
-
-## Make code
-
-```
-   $ bash ./configure
 ```
 
 ## Make and test code

@@ -2,7 +2,7 @@
 dnl Process this file with autoconf to produce a configure script.
 
 # Copyright (C) 2002-2012,
-# 2014-2019, 2023-2024 Rocky Bernstein <rocky@gnu.org>
+# 2014-2019, 2023-2024, 2026 Rocky Bernstein <rocky@gnu.org>
 
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -24,12 +24,12 @@ define(POSIXSHELL, bash)
 define(OK_BASH_VERS, 5.2)
 define(relstatus, 1.2.0)
 
-AC_INIT([bashdb],[OK_BASH_VERS-relstatus],[https://sourceforge.net/p/bashdb/bugs/new/])
+AC_INIT([bashdb],[OK_BASH_VERS-relstatus],[https://github.com/Trepan-Debuggers/bashdb/issues])
 
 dnl make sure we are using a recent autoconf version.
 dnl In particular we assume prefix will be set to "NONE" if --prefix
 dnl isn't given. Earlier autoconf' used "no" instead of "NONE".
-AC_PREREQ([2.69])
+AC_PREREQ([2.70])
 
 ##################################################################
 # See if --prefix was set. If not, set it to a reasonable default
